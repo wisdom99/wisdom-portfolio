@@ -62,6 +62,17 @@ export default function ThoughtsPage() {
         title="Thoughts"
         intro="A running collection of thoughts on AI-assisted engineering, responsibility, growth, and the judgment required to build reliable systems."
       >
+        <article id="flat-intelligence-bounded-authority" className="card thought-feature">
+          <p className="thought-kicker">Research contribution · Submitted December 24, 2026</p>
+          <h3>Flat Intelligence, Bounded Authority</h3>
+          <p>
+            A prediction submitted to Turing Post&apos;s 2027 Predictions Edition,
+            exploring how financial institutions can make organizational intelligence
+            more accessible while preserving accountable ownership, independently
+            verified decisions, and risk-bounded execution.
+          </p>
+          <p className="thought-summary">Editorial decision pending.</p>
+        </article>
         <Link className="card card-link thought-feature" href="/thoughts/agentic-sdlc">
           <p className="thought-kicker">Latest article · Agentic development</p>
           <h3>The Agentic SDLC: From Writing Code to Guiding Software Delivery</h3>
